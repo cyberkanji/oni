@@ -1,0 +1,17 @@
+build/
+out/
+*.obj
+*.exe
+*.sys
+*.dll
+*.lib
+*.pdb
+*.ilk
+*.idb
+*.exp
+*.iobj
+*.ipdb
+*.vcxproj*
+.vs/
+CMakeCache.txt
+CMakeFiles/
